@@ -1,0 +1,3 @@
+// Fixed upper-left virtual light: reflection shifts opposite the card normal.
+// Keep material response separate from the approved motion transforms.
+function materialLight(dx,dy,active=0){const rx=-dy*11,ry=dx*13;const energy=Math.min(1,Math.hypot(rx/11,ry/13)/Math.SQRT2);const facing=Math.max(0,Math.min(1,.5+(-dx-dy)*.25));return {'--light-x':`${32-ry*3.0}%`,'--light-y':`${24+rx*3.4}%`,'--metal-light':(.12+energy*(.19+.11*facing)).toFixed(3),'--coat-light':(.055+energy*(.045+.025*facing)).toFixed(3),'--art-light':(active*(.11+energy*(.57+.20*facing))).toFixed(3),'--text-light':(active*(.72+.28*energy)).toFixed(3),'--text-x':`${50-dx*46-dy*4}%`}}

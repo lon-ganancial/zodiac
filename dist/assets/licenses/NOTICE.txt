@@ -1,0 +1,1 @@
+Zodiac symbol outlines are derived from DejaVu Sans and normalized from the supplied V39 prototype. The upstream version is not established. DejaVu changes are in the public domain. See dejavu-bitstream-vera.txt for the full Bitstream Vera and DejaVu notice and terms.

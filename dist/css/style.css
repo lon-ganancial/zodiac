@@ -1,0 +1,691 @@
+
+:root{--satin-tile:url("data:image/webp;base64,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")}
+
+:root{--bg:#0c1018;--panel:#111722;--ink:#eae8e2;--muted:#8d95a3;--line:#29313e;--gold:#d6bd8e;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-synthesis:none}*{box-sizing:border-box}html{scrollbar-gutter:stable}body{margin:0;min-height:calc(100 * var(--design-svh, 1svh));background:radial-gradient(ellipse at 50% 10%,#1c2536 0%,transparent 48%),var(--bg)}button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:2px solid #ead6a8;outline-offset:5px}button:disabled{opacity:.45}a{color:inherit;text-decoration:none}.shell{min-height:calc(100 * var(--design-svh, 1svh));max-width:1120px;margin:auto;padding:0 40px;display:flex;flex-direction:column}.top{display:flex;align-items:center;justify-content:space-between;height:76px;border-bottom:1px solid #ffffff0b}.wordmark{font-weight:550;letter-spacing:.17em;font-size:13px;display:flex;align-items:center;gap:10px}.wordmark .icon{width:23px;height:23px;color:var(--gold)}main{flex:1;display:flex;flex-direction:column;padding:56px 0 62px;}h1,h2,p{margin:0}h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(44px,calc(6 * var(--design-vw, 1vw)),76px);letter-spacing:-.045em;line-height:1.05;margin:13px 0 14px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;max-width:980px;width:100%;margin:0 auto}.sign{--accent:#d6bd8e;--accent2:#8b7150;position:relative;display:flex;flex-direction:column;align-items:center;aspect-ratio:5/7;border:1px solid color-mix(in srgb,var(--accent) 26%,#4b5161);background:linear-gradient(150deg,#232b3a,#0f1520 42%,#26212f 76%,#10141d);border-radius:18px;transition:transform .28s,border-color .28s,box-shadow .28s,filter .28s;overflow:hidden;padding:18px 10px;isolation:isolate;box-shadow:0 10px 28px #00000038,inset 0 0 0 1px #ffffff12;}.sign:before,.sign:after{content:"";position:absolute;inset:8px;border-radius:13px;pointer-events:none}.sign:before{border:1px solid color-mix(in srgb,var(--accent) 72%,white);opacity:.72;box-shadow:inset 0 0 0 3px #111722,inset 0 0 0 4px color-mix(in srgb,var(--accent) 22%,transparent)}.sign:after{inset:auto 12% 10%;height:28%;background:radial-gradient(ellipse at 50% 40%,color-mix(in srgb,var(--accent) 18%,transparent),transparent 72%);filter:blur(12px);opacity:.72;}.sign:hover,.sign:focus-visible{border-color:color-mix(in srgb,var(--accent) 60%,white);box-shadow:0 16px 42px #0008,0 0 0 1px color-mix(in srgb,var(--accent) 14%,transparent),inset 0 0 0 1px #ffffff14;transform:translateY(-4px) scale(1.01);filter:saturate(1.06)}.sign:active{transform:scale(.985)}.sign .number{position:absolute;top:14px;left:16px;letter-spacing:.13em;color:#8d95a3;text-transform:uppercase;}.sign .number::after{content:" · back";opacity:.6}.glyph{display:block;font-family:"Segoe UI Symbol","DejaVu Sans",sans-serif;font-variant-emoji:text;font-weight:400;line-height:1;color:var(--accent);font-size:58px;margin-bottom:16px;text-shadow:0 0 22px color-mix(in srgb,var(--accent) 38%,transparent)}.sign-name{font-size:15px;letter-spacing:.12em;font-weight:650;text-transform:uppercase}.dates{color:#a9b1bf;font-size:10px;margin-top:8px;white-space:nowrap;letter-spacing:.08em;text-transform:uppercase}.sign .crest,.sign .spine{position:absolute;pointer-events:none}.sign .crest{width:76%;aspect-ratio:1;top:14%;border-radius:50%;border:1px solid color-mix(in srgb,var(--accent) 18%,transparent);box-shadow:0 0 0 17px #ffffff03,0 0 0 18px #ffffff08}.sign .spine{left:50%;top:11%;bottom:11%;width:1px;transform:translateX(-50%);background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--accent) 45%,transparent),transparent);opacity:.55}.footer{text-align:center;color:#7c8593;font-size:11px;padding:22px 0 26px;border-top:1px solid #ffffff0b}.footer a:hover{color:var(--gold)}
+/* V37.2 polish: cleaner header, no inspect helper, and no accidental text selection on cards */
+.top{height:84px;flex:0 0 84px;justify-content:center;align-items:center;flex-direction:column;gap:7px}
+.top .wordmark{margin:0;line-height:1}
+.landing-instruction{max-width:420px;text-align:center;text-wrap:balance;font-size:12px;line-height:1.45;color:#a9b1bf}
+
+.sign,.compat-option,.tilt,.printed-type,.card-heading,.card-label,.card-label *,.glyph,.flight-tile,.partner-reveal,.reveal{
+  user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;
+}
+
+
+/* Full-screen inspection stage. Reveal, idle and tilt each use their own transform layer. */
+dialog{--accent:#e9b974;--accent2:#de7b59;--shadow:#302013;position:fixed;inset:0;margin:0;width:100%;max-width:none;height:100%;max-height:none;border:0;padding:0;overflow:auto;background:#0b0f17;color:var(--ink);overscroll-behavior:contain}dialog::backdrop{background:#0b0f17}dialog[open]{animation:stage-in .25s ease both}.stage{position:relative;min-height:100%;display:flex;flex-direction:column;isolation:isolate;overflow:hidden}.stage:before{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(ellipse at 42% 44%,color-mix(in srgb,var(--accent) 15%,#0d1320) 0%,transparent 60%),#0b0f17}.stage:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.22;background-image:radial-gradient(circle,#e5e8f4 0.6px,transparent 1px),radial-gradient(circle,#c1cadd 0.5px,transparent 1px);background-size:97px 109px,151px 137px;background-position:13px 24px,62px 13px;mask-image:radial-gradient(ellipse at center,#000,transparent 85%)}.detail{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);width:min(950px,100%);padding:38px 40px 42px;gap:65px;align-items:center;margin:auto;flex:1}.card-stage{position:relative;display:grid;place-items:center;min-height:480px;perspective:1100px;isolation:isolate}.card-stage > .single-halo{position:absolute;width:83%;aspect-ratio:1;border:1px solid color-mix(in srgb,var(--accent) 13%,transparent);border-radius:50%;box-shadow:0 0 0 25px #ffffff02,0 0 0 26px #ffffff08;pointer-events:none;z-index:-1}.card-stage:after{content:"";position:absolute;bottom:5%;width:60%;height:30px;background:#0008;filter:blur(18px);border-radius:50%;z-index:-1}.reveal{position:relative;width:min(100%,292px);transform-style:preserve-3d}.hit{position:absolute;inset:0;z-index:5;transform:translateZ(10px);touch-action:pan-y;}.float{--float-x:0px;--float-rest:0px;--float-peak:-9px;--float-rz:0deg;transform-style:preserve-3d;transform-origin:50% 88%;animation:float 6s ease-in-out infinite;animation-delay:0s}.tilt{--rx:0deg;--ry:0deg;--px:0px;--py:0px;position:relative;width:100%;aspect-ratio:5/7;transform:rotateX(var(--rx)) rotateY(var(--ry));transform-style:preserve-3d;touch-action:pan-y;outline:none;cursor:grab;}.tilt.active{cursor:grabbing;}.card-back{position:absolute;inset:1px;transform:translateZ(-2px);background:linear-gradient(135deg,#766d54,#272b38 40%,#c2a375 80%,#373346);border-radius:17px;box-shadow:0 21px 55px #0009,0 0 24px color-mix(in srgb,var(--accent) 10%,transparent)}.face{position:absolute;inset:0;overflow:hidden;border-radius:17px;border:1px solid color-mix(in srgb,var(--accent) 85%,white);background:#151c2b;box-shadow:inset 0 0 0 1px #ffffff30,inset 0 0 0 3px #181b25,0 0 0 1px #1118;isolation:isolate}.art{position:absolute;inset:3px;border-radius:14px;overflow:hidden;background:radial-gradient(ellipse at 50% 43%,color-mix(in srgb,var(--accent2) 31%,#161e35),#0b1425 75%)}.art svg{width:110%;height:110%;position:absolute;left:-5%;top:-5%;transform:translate(var(--px),var(--py));transition:none;}.card-vignette{position:absolute;inset:0;background:linear-gradient(180deg,#0b1223a8 0%,transparent 25%,transparent 64%,#080d1bdd 100%);pointer-events:none}.inner-frame{position:absolute;inset:11px;border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);border-radius:10px;pointer-events:none}.inner-frame:before,.inner-frame:after{content:"";position:absolute;width:10px;height:10px;border:1px solid color-mix(in srgb,var(--accent) 80%,transparent);transform:rotate(45deg);background:#182033;left:calc(50% - 5.5px)}.inner-frame:before{top:-5.5px}.inner-frame:after{bottom:-5.5px}.card-heading{position:absolute;top:24px;left:23px;right:23px;display:flex;justify-content:space-between;align-items:center;color:var(--accent);font-size:9px;letter-spacing:.18em;text-transform:uppercase}.card-label{position:absolute;bottom:31px;left:14px;right:14px;text-align:center;text-shadow:0 2px 16px #000}.card-label small{display:block;font-size:10px;color:var(--accent);letter-spacing:.2em;text-transform:uppercase;margin-bottom:7px}.card-label strong{display:block;font-family:Georgia,serif;font-size:39px;font-weight:400;line-height:1.05;letter-spacing:.015em;color:#fff6e3}.card-label .sub{font-size:10px;letter-spacing:.13em;text-transform:uppercase;margin-top:8px;color:#c8c9cf}/* Selective foil: a satin print beneath a stamped metallic rim. The light
+   coordinates are derived from card orientation, not a cursor spotlight. */
+@property --light-x{syntax:"<percentage>";inherits:true;initial-value:32%}
+@property --light-y{syntax:"<percentage>";inherits:true;initial-value:24%}
+@property --metal-light{syntax:"<number>";inherits:true;initial-value:.12}
+@property --coat-light{syntax:"<number>";inherits:true;initial-value:.055}
+.tilt{--light-x:32%;--light-y:24%;--metal-light:.12;--coat-light:.055;}
+
+.foil,.glare{position:absolute;inset:0;pointer-events:none;border-radius:inherit}
+/* One nonrepeating pearlescent highlight, restricted to the outer metal rim. */
+.foil{padding:3px;opacity:var(--metal-light);background:radial-gradient(ellipse 60% 46% at var(--light-x) var(--light-y),#fff7e3 0%,#e9dfc5 20%,#b6c8d5 44%,#d3b8b6 62%,transparent 100%),linear-gradient(145deg,#d8bf89 0%,#655846 35%,#ac9671 73%,#ead6ad 100%);mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;mix-blend-mode:screen}
+/* Fine, non-periodic texture is visible only in the metallic rim. */
+.foil:after{content:"";position:absolute;inset:0;background-image:var(--satin-tile);background-size:160px 160px;opacity:.20;mix-blend-mode:soft-light}
+/* Low-contrast satin coating, below typography. No full-art rainbow. */
+.glare{opacity:var(--coat-light);mix-blend-mode:screen;background:radial-gradient(ellipse 37% 24% at var(--light-x) var(--light-y),#f8f4e8 0%,#d7e2ed88 32%,#d7e2ed22 67%,transparent 100%)}
+/* A second, narrow specular trace follows the inset stamped frame. */
+.inner-frame .frame-light{position:absolute;inset:-1px;border-radius:inherit;padding:1px;pointer-events:none;background:radial-gradient(ellipse 52% 46% at var(--light-x) var(--light-y),#fff5dc 0%,#d7e5ef99 36%,transparent 85%);opacity:var(--metal-light);mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;mix-blend-mode:screen}
+
+@media(prefers-reduced-motion:reduce){.foil,.glare,.frame-light{opacity:0!important}}
+.info{max-width:390px}.info h2:not(:where(#compat-heading)){font-family:Georgia,serif;font-size:clamp(49px,calc(6 * var(--design-vw, 1vw)),78px);font-weight:400;line-height:1.03;margin:13px 0 8px;letter-spacing:-.05em}.info .subtitle{color:#aeb6c4;font-size:13px;letter-spacing:.015em}.info .desc{line-height:1.75;color:#c2c8d2;font-size:14px;margin:25px 0}.facts{border-top:1px solid #ffffff16;border-bottom:1px solid #ffffff16;display:grid;grid-template-columns:1fr 1fr;margin-bottom:20px}.fact{padding:15px 0}.fact:nth-child(2){padding-left:20px;border-left:1px solid #ffffff16}.fact span{display:block;font-size:10px;letter-spacing:.12em;color:#8e98a8;text-transform:uppercase;margin-bottom:6px}.fact b{font-size:14px;font-weight:500}
+@keyframes stage-in{from{opacity:0}to{opacity:1}}@keyframes float{0%,100%{transform:translate3d(var(--float-x),var(--float-rest),0) rotateZ(var(--float-rz))}50%{transform:translate3d(var(--float-x),var(--float-peak),0) rotateZ(var(--float-rz))}}
+@media(max-width:850px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}.detail{gap:34px}.card-stage{min-height:430px}.reveal{width:min(100%,263px)}}@media(max-width:600px){.shell{padding:0 19px}.top{height:60px}main{padding:38px 0 42px;justify-content:flex-start}.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.sign{min-height:112px;padding:13px 4px 9px}.sign .number{top:7px;left:8px;font-size:8px}.glyph{font-size:32px;margin-bottom:8px}.sign-name{font-size:12px}.dates{font-size:9px;margin-top:4px}.detail{grid-template-columns:1fr;gap:28px;padding:9px 24px 24px;margin:0 auto;flex:1}.card-stage{min-height:350px}.card-stage > .single-halo{width:min(92%,310px)}.reveal{width:min(calc(65 * var(--design-vw, 1vw)),236px)}.info{max-width:none;text-align:center}.info h2:not(:where(#compat-heading)){font-size:49px;margin:7px 0}.info .desc{margin:15px 0;font-size:13px}.facts{text-align:left;margin-bottom:14px}.fact{padding:11px 0}}@media(max-width:340px){.shell{padding:0 12px}.sign{min-height:101px}.dates{font-size:8px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-delay:0s!important;transition-duration:.001ms!important}.tilt{transform:none!important}.art svg{transform:none!important}.foil,.glare{opacity:0!important}}
+
+/* Shared-element-like journey between the grid tile and the inspection card. */
+#viewer[open]{animation:none}
+#viewer.journey{background:transparent;animation:none;overflow:hidden}
+#viewer.journey::backdrop{background:transparent}
+#viewer.journey .stage{pointer-events:none}
+#viewer.journey .reveal,#viewer.journey .info,#viewer.journey .float{animation:none!important}
+#viewer.journey .tilt{transition:none;}
+
+#viewer.journey .hit{pointer-events:none}
+#viewer.journey .card-stage{perspective:none}
+#viewer.journey #reveal{backface-visibility:hidden}
+#viewer.journey .stage:before{animation:veil-in .70s ease both}
+#viewer.journey .stage:after{animation:stars-in .70s ease both}
+#viewer.journey .card-stage > .single-halo{animation:stage-in .55s .13s both}
+/* The destination shadow belongs to the arriving card, not the stage entrance. */
+#viewer.journey .card-stage:after{animation:card-shadow-arrive var(--journey-open,1080ms) linear both}
+#viewer.journey.departing .stage:before{animation:veil-out .82s ease both}
+#viewer.journey.departing .stage:after{animation:stars-out .78s ease both}
+#viewer.journey.departing .card-stage > .single-halo{animation:veil-out .38s ease both}
+#viewer.journey.departing .card-stage:after{animation:card-shadow-depart var(--journey-close,860ms) linear both}
+@keyframes card-shadow-arrive{0%,56%{opacity:0;animation-timing-function:cubic-bezier(.42,0,.58,1)}76%,100%{opacity:1}}
+@keyframes card-shadow-depart{0%,12%{opacity:1;animation-timing-function:cubic-bezier(.42,0,.58,1)}42%,100%{opacity:0}}
+.flight-tile{position:fixed!important;z-index:20;pointer-events:none;overflow:hidden;margin:0;min-height:0!important;transform-origin:center;transition:none!important;will-change:transform,opacity;backface-visibility:hidden}.flight-tile .glyph{color:var(--accent)}
+@keyframes veil-in{from{opacity:0}to{opacity:1}}@keyframes veil-out{from{opacity:1}to{opacity:0}}@keyframes stars-in{from{opacity:0}to{opacity:.22}}@keyframes stars-out{from{opacity:.22}to{opacity:0}}
+
+/* V8: angle-sensitive decorative foil and individually stamped typography. */
+@property --art-light{syntax:"<number>";inherits:true;initial-value:0}
+@property --text-light{syntax:"<number>";inherits:true;initial-value:0}
+@property --text-x{syntax:"<percentage>";inherits:true;initial-value:50%}
+.tilt{--art-light:0;--text-light:0;--text-x:50%;transition:none;}
+.tilt.active{transition:none;}
+.art-foil{opacity:var(--art-light);mix-blend-mode:screen;pointer-events:none}
+.art-foil-light{transform-box:view-box;transform:translate(calc(var(--light-x) - 50%),calc(var(--light-y) - 50%))}
+/* The reflection travels across the glyphs, not a rectangle over the text. */
+@supports ((background-clip:text) or (-webkit-background-clip:text)){
+.card-label strong,.card-label small,.card-label .sub,.card-heading>span:first-child{
+  --stamp-base:var(--accent);background-image:linear-gradient(112deg,var(--stamp-base) 0%,var(--stamp-base) 30%,color-mix(in srgb,var(--stamp-base),#c3d1e8 calc(var(--text-light) * 57%)) 40%,color-mix(in srgb,var(--stamp-base),#fffdf5 calc(var(--text-light) * 100%)) 49%,color-mix(in srgb,var(--stamp-base),#e8bf8a calc(var(--text-light) * 62%)) 57%,var(--stamp-base) 70%,var(--stamp-base) 100%);background-size:260% 100%;background-position:var(--text-x) 50%;background-repeat:no-repeat;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;text-shadow:none;filter:drop-shadow(0 2px 5px #0009);}
+.card-label strong{--stamp-base:#fff6e3;width:max-content;max-width:100%;margin-inline:auto}
+.card-label small,.card-label .sub{width:max-content;max-width:100%;margin-inline:auto}
+.card-label .sub{--stamp-base:#c8c9cf}
+}
+@media(prefers-reduced-motion:reduce){.art-foil{opacity:0!important}.tilt{--text-light:0!important;--text-x:50%!important}}
+
+/* Card inspection is independent of the close control. */
+.hit{cursor:grab}.hit:active{cursor:grabbing}.tilt:focus-visible{outline:2px solid var(--accent);outline-offset:7px;border-radius:17px}
+@media(max-width:600px){.detail{padding:30px 24px 36px}}
+
+/* V10: compact, viewport-aware collection. Keep the original 5:7 card shape. */
+.shell{max-width:1600px;padding-inline:clamp(16px,calc(3 * var(--design-vw, 1vw)),48px)}
+.top{justify-content:center}
+.top .wordmark{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:13px;font-weight:550;letter-spacing:.17em;line-height:1;margin:0}
+.top .wordmark .icon{width:21px;height:21px}
+main{padding:14px 0 16px;justify-content:center;min-height:0}
+.footer{padding:12px 0 14px;line-height:14px;flex-shrink:0}
+.grid{max-width:850px;gap:14px}
+.sign .number::after{content:none}
+/* Scale the contents with the card, including the traveling clone in the dialog. */
+.sign{container-type:inline-size;min-width:0;min-height:0;padding:12px 6px}
+.sign .glyph{font-size:clamp(26px,32cqw,58px);margin-bottom:clamp(6px,8cqw,16px)}
+.sign .sign-name{font-size:clamp(10px,8cqw,15px);letter-spacing:.09em}
+.sign .dates{font-size:clamp(8px,5.5cqw,10px);letter-spacing:.025em;}
+.sign .number{top:clamp(7px,7cqw,14px);left:clamp(8px,8cqw,16px);font-size:9px}
+@media(min-width:900px) and (min-aspect-ratio:4/3){
+  .grid{grid-template-columns:repeat(6,minmax(0,1fr));max-width:none;width:min(100%,1480px,max(670px,calc((calc(100 * var(--design-svh, 1svh)) - 150px) * 2.142857 + 70px)))}
+}
+@media(max-width:600px){
+  .shell{padding-inline:clamp(12px,calc(4 * var(--design-vw, 1vw)),19px)}
+  .grid{gap:8px;grid-template-columns:repeat(3,minmax(0,1fr))}
+  .sign{border-radius:12px;padding:10px 3px;min-height:0}
+  .sign:before{inset:5px;border-radius:8px}
+  .sign .crest{box-shadow:0 0 0 10px #ffffff03,0 0 0 11px #ffffff08}
+  .sign .number{font-size:8px}
+  .top{height:48px;flex-basis:48px}
+  main{padding:12px 0 14px}
+}
+/* V11: one persistent instruction, without per-card controls. */
+.top{flex-direction:column;gap:7px}
+.landing-instruction{color:#a9b1bf;text-align:center}
+@media(max-width:600px){.top{height:72px;flex-basis:72px;gap:6px}.landing-instruction{max-width:280px;font-size:11px;line-height:1.35}}
+
+/* V12: editorial profile and an understated, two-state trait interaction. */
+.info h2:not(:where(#compat-heading)){margin-top:0}.info .subtitle{margin:0 0 7px}.info .desc{margin:14px 0 20px}.facts{margin-bottom:0}.fact small{display:block;margin-top:5px;font-size:12px;line-height:1.45;color:#a6afbd;letter-spacing:0;text-transform:none}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+
+
+@media(max-width:600px){.detail{gap:24px;padding:23px 24px 30px;align-content:start;flex:0 0 auto;margin:auto}.card-stage{min-height:calc(min(calc(65 * var(--design-vw, 1vw)),236px) * 1.4 + 12px)}.info h2:not(:where(#compat-heading)){margin:0 0 7px}.info .desc{margin:8px 0 16px}.facts{margin-bottom:0}.fact small{font-size:11px}}
+
+
+
+/* Size the trait row to its visible text; retain the outgoing text for the crossfade. */
+
+
+
+
+
+
+
+
+/* Secondary return action: a quiet glyph with a full-size hit target. */
+.info-title-row{position:relative;display:flex;align-items:flex-start;gap:8px}
+.info-title-row h2{min-width:0;flex:1;overflow-wrap:normal;font-size:clamp(49px,calc(5.1 * var(--design-vw, 1vw)),72px)}
+.info-close{flex:0 0 44px;width:44px;height:44px;margin:0 -5px 0 0;display:grid;place-items:center;border:0;border-radius:8px;background:transparent;color:#858e9e;transition:color .2s ease,background .2s ease;cursor:pointer}
+.info-close:hover,.info-close:focus-visible{color:#eae8e2;background:#ffffff08}
+.info-close:focus-visible{outline:1px solid var(--accent);outline-offset:1px}
+.info-close:active{background:#ffffff12}
+.info-close .icon{width:17px;height:17px;pointer-events:none}
+@media(max-width:600px){.info-title-row{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:0;align-items:center}.info-title-row h2{grid-column:2;justify-self:center;font-size:clamp(35px,calc(12 * var(--design-vw, 1vw)),49px)}.info-close{grid-column:3;grid-row:1;margin:0 -5px 0 0;justify-self:end}}
+@media(prefers-reduced-motion:reduce){.info-close{transition:none}}
+
+/* Subtle satin substrate; no animated filter or external asset. */
+.art::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:var(--satin-tile);background-size:160px 160px;opacity:.085;mix-blend-mode:soft-light}
+
+/* V19: a shallow, directional pickup, with a stable grid hit area. */
+.sign-slot{position:relative;min-width:0;display:grid;align-items:stretch}
+.sign-slot>.sign{width:100%;--gx:0deg;--gy:0deg;--lift:0px;--grow:1;transform:translateY(var(--lift)) perspective(1100px) rotateX(var(--gx)) rotateY(var(--gy)) scale(var(--grow));}
+
+.sign-slot.is-picked{z-index:2}
+
+@media(prefers-reduced-motion:reduce){.sign-slot>.sign{transform:none!important}}
+
+/* V20: sealed celestial backs, with the same material language as the fronts. */
+.sign{--back-x:50%;--back-y:50%;--back-sweep:50%;--back-light:0;--back-line:color-mix(in srgb,var(--accent) 45%,#303645);border-radius:clamp(10px,7cqw,17px);border:1px solid color-mix(in srgb,var(--accent) 53%,#394352);background:radial-gradient(ellipse at 50% 43%,color-mix(in srgb,var(--accent2) 15%,#192233),transparent 67%),linear-gradient(155deg,#192231,#101725 68%,#131b29);box-shadow:0 10px 28px #00000038,inset 0 0 0 2px #141a25;justify-content:center;padding:clamp(9px,6cqw,14px) 5px;gap:0}
+.sign:before{inset:clamp(5px,4cqw,8px);border-radius:clamp(6px,4cqw,10px);border:1px solid var(--back-line);opacity:.68;box-shadow:none;z-index:1}
+.sign:after{inset:2px;height:auto;border-radius:inherit;background-image:var(--satin-tile);background-size:160px 160px;filter:none;opacity:.085;mix-blend-mode:soft-light;z-index:-1}
+.sign .back-emblem{position:relative;display:grid;place-items:center;width:72%;aspect-ratio:1;flex:none;margin:0 0 clamp(5px,3.3cqw,8px)}
+.sign .crest{inset:0;width:100%;height:100%;aspect-ratio:auto;border:0;border-radius:0;box-shadow:none;color:var(--accent);opacity:calc(.61 + var(--back-light)*.29);filter:drop-shadow(0 0 5px color-mix(in srgb,var(--accent) 13%,transparent))}
+.sign .glyph{position:relative;z-index:1;font-size:clamp(27px,33cqw,65px);text-shadow:none;color:var(--accent);}
+@supports (background-clip:text) or (-webkit-background-clip:text){.sign .glyph{background-image:linear-gradient(115deg,color-mix(in srgb,var(--accent) 80%,white),var(--accent) 38%,color-mix(in srgb,var(--accent) 48%,#fff7df) 49%,var(--accent) 60%,color-mix(in srgb,var(--accent) 82%,#b6a58e));background-size:240% 100%;background-position:var(--back-sweep) 50%;background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent}}
+.sign .sign-name{position:relative;z-index:2;font-family:Georgia,"Times New Roman",serif;font-size:clamp(13px,11cqw,24px);font-weight:400;line-height:1.15;text-transform:none;letter-spacing:0;color:#fff3df;max-width:100%;white-space:nowrap}
+.sign .dates{position:relative;z-index:2;font-size:clamp(8px,6.1cqw,11px);letter-spacing:0;text-transform:none;color:#b5bdcb;margin-top:5px;line-height:1.3;white-space:nowrap}
+.sign .number{top:clamp(8px,7cqw,15px);left:clamp(9px,8cqw,17px);font-size:clamp(8px,5cqw,10px);letter-spacing:.12em;color:color-mix(in srgb,var(--accent) 62%,#8b94a3)}
+.sign .back-rim{position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;z-index:3;background:radial-gradient(ellipse 65% 54% at var(--back-x) var(--back-y),#fff5dc 0%,color-mix(in srgb,var(--accent) 70%,white) 32%,transparent 82%);opacity:calc(var(--back-light)*.83);mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;mix-blend-mode:screen}
+
+@media(max-width:600px){.sign{border-radius:12px;padding:8px 3px}.sign .back-emblem{width:70%;margin-bottom:5px}.sign .sign-name{font-size:clamp(12px,12.5cqw,17px)}.sign .dates{font-size:clamp(8.5px,8.5cqw,10px);margin-top:4px}.sign .number{font-size:8px}}
+@media(max-width:340px){.sign .dates{font-size:8.5px}.sign .sign-name{font-size:clamp(11px,12.5cqw,14px)}}
+@media(prefers-reduced-motion:reduce){.sign .back-rim{opacity:0!important}.sign .crest{opacity:.61!important}}
+
+/* V21: the pickup elevation (--back-light, 0..1) drives every surface response.
+   Keep one shadow topology at all elevations. is-picked only controls stacking. */
+.sign-slot>.sign{
+  transition:none;
+  border-color:color-mix(in srgb, color-mix(in srgb,var(--accent) 53%,#394352), color-mix(in srgb,var(--accent) 70%,#657080) calc(var(--back-light)*100%));
+  box-shadow:0 calc(10px + 6px*var(--back-light)) calc(28px + 14px*var(--back-light)) rgb(0 0 0 / calc(0.219608 + 0.313725*var(--back-light))),
+    0 0 0 1px color-mix(in srgb,var(--accent) calc(14%*var(--back-light)),transparent),
+    inset 0 0 0 2px #141a25;
+  filter:saturate(calc(1 + .06*var(--back-light)));
+}
+/* Keyboard focus remains visible without pretending the card has been lifted. */
+.sign-slot>.sign:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+
+/* V22: small discoverability and readability refinements. */
+
+
+
+@media (hover:none) and (pointer:coarse){
+  .card-stage{grid-template-rows:auto auto;align-content:center;gap:12px}
+  
+  .card-stage:after{bottom:calc(5% + 12px)}
+}
+@media(max-width:600px){.sign .dates{font-size:clamp(9.5px,10cqw,11px);letter-spacing:-.015em}}
+@media(max-width:340px){.sign .dates{font-size:9px}}
+
+/* V24: stable material gradients, composited shadow endpoints and quiet idle effects. */
+.sign-slot{--pickup-alpha:0;--gx:0deg;--gy:0deg;--lift:0px;--grow:1;isolation:isolate}
+.sign-slot::before,.sign-slot::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:clamp(10px,7cqw,17px);z-index:-1;transform:translateY(var(--lift)) perspective(1100px) rotateX(var(--gx)) rotateY(var(--gy)) scale(var(--grow))}
+.sign-slot::before{box-shadow:0 10px 28px #00000038;opacity:calc(1 - var(--pickup-alpha))}
+.sign-slot::after{box-shadow:0 16px 42px rgb(0 0 0 / .533333);opacity:var(--pickup-alpha)}
+.sign-slot>.sign{box-shadow:inset 0 0 0 2px #141a25;filter:none;border-color:color-mix(in srgb,var(--accent) 53%,#394352)}
+.sign .back-rim{background:none;overflow:hidden}
+.sign .back-rim::before{content:"";position:absolute;inset:-50%;background:radial-gradient(ellipse 32.5% 27% at center,#fff5dc 0%,color-mix(in srgb,var(--accent) 70%,white) 32%,transparent 82%);transform:translate(calc((var(--back-x) - 50%) / 2),calc((var(--back-y) - 50%) / 2))}
+/* Keep fixed gradient shapes; translate their centers instead of repainting gradient parameters. */
+.foil{background:linear-gradient(145deg,#d8bf89 0%,#655846 35%,#ac9671 73%,#ead6ad 100%);overflow:hidden}
+.foil::before{content:"";position:absolute;inset:-50%;background:radial-gradient(ellipse 30% 23% at center,#fff7e3 0%,#e9dfc5 20%,#b6c8d5 44%,#d3b8b6 62%,transparent 100%);transform:translate(calc((var(--light-x) - 50%) / 2),calc((var(--light-y) - 50%) / 2))}
+.glare{background:none;overflow:hidden}
+.glare::before{content:"";position:absolute;inset:-50%;background:radial-gradient(ellipse 18.5% 12% at center,#f8f4e8 0%,#d7e2ed88 32%,#d7e2ed22 67%,transparent 100%);transform:translate(calc((var(--light-x) - 50%) / 2),calc((var(--light-y) - 50%) / 2))}
+.inner-frame .frame-light{background:none;overflow:hidden}
+.frame-light::before{content:"";position:absolute;inset:-50%;background:radial-gradient(ellipse 26% 23% at center,#fff5dc 0%,#d7e5ef99 36%,transparent 85%);transform:translate(calc((var(--light-x) - 50%) / 2),calc((var(--light-y) - 50%) / 2))}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media(max-width:600px){.sign-slot::before,.sign-slot::after{border-radius:12px}}
+@media(prefers-reduced-motion:reduce){.sign-slot::before,.sign-slot::after{transform:none!important}}
+
+.sign-slot.in-flight::before,.sign-slot.in-flight::after{opacity:0!important}
+
+/* Allow zodiac glyph ascenders, descenders and side bearings to paint fully. */
+.sign .glyph{line-height:1.35;padding:.15em .2em;white-space:nowrap;}
+
+/* Shared vector glyphs: identical silhouette on both faces; no font metrics or runtime bounding-box correction. */
+.sign .glyph{display:block;width:clamp(27px,33cqw,65px);height:auto;aspect-ratio:1;max-width:72%;margin:0;padding:0;line-height:normal;background:none;overflow:visible;flex:none;filter:drop-shadow(0 0 8px color-mix(in srgb,var(--accent) 23%,transparent))}
+
+/* V25: pause only ambient motion; never interrupt the shared-element journey. */
+html.page-hidden #viewer .float, #viewer.card-offscreen:not(.journey) #reveal .float{animation-play-state:paused}
+
+
+/* V26: lightweight inspection tier. Retain the central moving foil and title shine;
+   remove the redundant moving coat/inner-rim highlights and keep metadata static. */
+html[data-render-tier="light"] .glare,html[data-render-tier="light"] .frame-light{opacity:0!important}
+html[data-render-tier="light"] .card-label small,html[data-render-tier="light"] .card-label .sub,html[data-render-tier="light"] .card-heading>span:first-child{--text-light:0!important;--text-x:50%!important;filter:none}
+
+
+
+/* V27: localized hover writes, one shadow transform, and fixed highlight layers. */
+.sign-slot::before,.sign-slot::after{content:none}
+.pickup-shadow{position:absolute;inset:0;pointer-events:none;z-index:-1;border-radius:clamp(10px,7cqw,17px);transform-origin:center}
+.pickup-shadow>span{position:absolute;inset:0;border-radius:inherit;pointer-events:none}
+.shadow-rest{box-shadow:0 10px 28px #00000038;opacity:1}
+.shadow-lift{box-shadow:0 16px 42px rgb(0 0 0 / .533333);opacity:0}
+.sign-slot.in-flight .pickup-shadow{opacity:0}
+.sign .back-rim::before,.foil::before,.glare::before,.frame-light::before{content:none}
+.back-rim-light,.reflect-light{position:absolute;inset:-50%;pointer-events:none;display:block}
+.back-rim-light{background:radial-gradient(ellipse 32.5% 27% at center,#fff5dc 0%,color-mix(in srgb,var(--accent) 70%,white) 32%,transparent 82%)}
+.foil>.reflect-light{background:radial-gradient(ellipse 30% 23% at center,#fff7e3 0%,#e9dfc5 20%,#b6c8d5 44%,#d3b8b6 62%,transparent 100%)}
+.glare>.reflect-light{background:radial-gradient(ellipse 18.5% 12% at center,#f8f4e8 0%,#d7e2ed88 32%,#d7e2ed22 67%,transparent 100%)}
+.frame-light>.reflect-light{background:radial-gradient(ellipse 26% 23% at center,#fff5dc 0%,#d7e5ef99 36%,transparent 85%)}
+@media(max-width:600px){.pickup-shadow{border-radius:12px}}
+@media(prefers-reduced-motion:reduce){.pickup-shadow{transform:none!important}}
+
+html[data-grid-render-tier="light"] .sign-slot .back-rim{opacity:0!important;transition:opacity 180ms ease-out}
+/* The flight clone retains the same fallback finish. */
+html[data-grid-render-tier="light"] .flight-tile .back-rim{visibility:hidden}
+
+/* V28: compatibility is a secondary view of the existing information column.
+   Both panels share a grid cell so switching views cannot move the card. */
+.info{display:grid;min-width:0}
+.info-panel{grid-area:1/1;min-width:0;align-self:center}
+.info-panel[inert]{visibility:hidden;pointer-events:none}
+
+.compat-entry{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:10px 0 0;border:0;background:none;color:color-mix(in srgb,var(--accent) 75%,#aeb6c4);text-align:left;font-size:13px;line-height:1.3;transition:color .18s ease}
+.compat-entry:hover,.compat-entry:focus-visible{color:#f3e8d5}
+.compat-entry .icon{width:17px;height:17px;flex:none}.compat-entry .compat-chevron{margin-left:auto;width:14px;height:14px;color:#929baa}
+.compat-header{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:5px;margin-bottom:9px}
+.compat-header h2{font-family:Georgia,serif;font-size:clamp(23px,calc(3 * var(--design-vw, 1vw)),30px);font-weight:400;line-height:1.1;margin:0;color:var(--ink);text-align:center}
+.compat-header .info-close{margin:0;justify-self:end;grid-column:3;grid-row:1}.compat-header h2{grid-column:2;grid-row:1}
+.compat-header .compat-back{grid-column:1;grid-row:1;justify-self:start;margin-left:-5px}
+.compat-prompt{font-size:13px;color:#aeb6c4;line-height:1.5;margin:0 0 14px;text-align:center}
+.compat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.compat-option{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-width:0;min-height:64px;padding:7px 2px;border:1px solid #ffffff17;border-radius:5px;background:#ffffff04;color:#aeb6c4;transition:background .18s ease,border-color .18s ease,color .18s ease}
+.compat-option svg{width:28px;height:28px;display:block;color:var(--partner-accent);opacity:.82}
+.compat-option span{font-size:11px;line-height:1.2;white-space:nowrap}
+.compat-option:hover,.compat-option:focus-visible{border-color:color-mix(in srgb,var(--partner-accent) 45%,transparent);background:#ffffff09;color:#eae8e2}
+.compat-option:focus-visible{outline:1px solid var(--partner-accent);outline-offset:2px}
+.compat-option[aria-pressed="true"]{border-color:var(--partner-accent);background:color-mix(in srgb,var(--partner-accent) 9%,transparent);color:var(--partner-accent)}
+.compat-option[aria-pressed="true"] svg{opacity:1}
+@media(max-width:600px){.info-panel{align-self:start}.compat-header h2{font-size:23px}.compat-entry{padding-top:8px}}
+@media(prefers-reduced-motion:reduce){.compat-entry,.compat-option{transition:none}}
+
+/* V29: paired inspection is opt-in; single-card layout stays untouched. */
+.partner-reveal[hidden],.pair-ground[hidden]{display:none!important}
+#viewer.paired .detail{width:min(1240px,100%);grid-template-columns:minmax(0,1.72fr) minmax(0,1fr);gap:clamp(24px,calc(4 * var(--design-vw, 1vw)),64px)}
+#viewer.paired .card-stage{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(2px,calc(1 * var(--design-vw, 1vw)),14px);min-height:452px;align-items:center}
+#viewer.paired .reveal{width:min(100%,278px);grid-row:1;align-self:center}
+#viewer.paired #reveal{grid-column:1;justify-self:end;margin-right:-10px;z-index:2}
+#viewer.paired .partner-reveal{grid-column:2;justify-self:start;margin-left:-10px;z-index:2}
+#viewer.paired #reveal .float{--float-x:24px;--float-rest:-3px;--float-peak:-13px;--float-rz:-8deg;transform-origin:62% 86%}
+#viewer.paired .partner-reveal .float{--float-x:-24px;--float-rest:4px;--float-peak:-6px;--float-rz:8deg;transform-origin:38% 86%}
+
+#viewer.paired .card-stage > .single-halo{width:min(98%,560px);border-color:color-mix(in srgb,var(--accent) 8%,transparent)}
+#viewer.paired .card-stage:after{opacity:0}
+.pair-ground{position:absolute;inset:auto 0 5%;height:30px;display:grid;grid-template-columns:1fr 1fr;gap:24px;pointer-events:none;z-index:-1}
+.pair-ground span{width:65%;justify-self:center;background:#0008;filter:blur(18px);border-radius:50%}
+.pair-ground[hidden]{display:none}
+#viewer.pair-moving .card-stage:after{opacity:0}
+#viewer.pair-moving .hit{pointer-events:none}
+#viewer.pair-coupled #reveal{z-index:3}
+#viewer.pair-coupled #partner-reveal{z-index:2}
+
+
+
+
+.partner-reveal .float{animation-delay:0s}
+#viewer.partner-offscreen .partner-reveal .float{animation-play-state:paused}
+@media(max-width:850px){#viewer.paired .detail{grid-template-columns:1fr;width:min(620px,100%);gap:28px;margin:auto}#viewer.paired .card-stage{min-height:0;grid-template-rows:auto;column-gap:8px}#viewer.paired .card-stage > .single-halo{width:min(96%,420px)}#viewer.paired .info{max-width:390px;width:100%;justify-self:center}#viewer.paired .pair-ground{bottom:-4%;height:21px}#viewer.paired #reveal{margin-right:-8px}#viewer.paired .partner-reveal{margin-left:-8px}#viewer.paired #reveal .float{--float-x:16px;--float-rz:-6deg;--float-rest:-2px;--float-peak:-10px}#viewer.paired .partner-reveal .float{--float-x:-16px;--float-rz:6deg;--float-rest:3px;--float-peak:-4px}}
+@media(max-width:600px){#viewer.paired .detail{padding:23px 24px 30px;gap:24px}#viewer.paired .card-stage{column-gap:8px}#viewer.paired .reveal{width:min(100%,230px)}#viewer.paired .face,#viewer.paired .card-back{border-radius:11px}#viewer.paired .art{border-radius:9px}#viewer.paired .inner-frame{inset:7px;border-radius:7px}#viewer.paired #reveal{margin-right:-4px}#viewer.paired .partner-reveal{margin-left:-4px}#viewer.paired #reveal .float{--float-x:9px;--float-rz:-4deg;--float-rest:-1px;--float-peak:-7px}#viewer.paired .partner-reveal .float{--float-x:-9px;--float-rz:4deg;--float-rest:2px;--float-peak:-3px}}
+@media(hover:none) and (pointer:coarse){#viewer.paired .card-stage{grid-template-rows:auto auto;row-gap:12px}#viewer.paired .pair-ground{bottom:13px}}
+
+/* V30: the compatibility results are a secondary panel, not a new page. */
+#compat-picker[hidden],#compat-result[hidden]{display:none!important}
+#compat-result{text-align:left}
+.compat-result-identity{text-align:center;padding:4px 0 0;border:0}
+.compat-result-identity :is(h3,h2){font:400 clamp(26px,calc(3 * var(--design-vw, 1vw)),38px)/1.12 Georgia,serif;color:var(--ink);margin:0 0 8px;letter-spacing:-.035em}
+.compat-connection{font:400 17px/1.3 Georgia,serif;color:color-mix(in srgb,var(--accent) 60%,var(--pair-accent,var(--accent)));margin:0}
+.compat-overview{font-size:14px;line-height:1.7;color:#c2c8d2;margin:22px 0 20px;text-align:left;text-wrap:pretty}
+.compat-insight{margin:0 0 16px}.compat-insight h4{font-size:13px;font-weight:500;display:flex;align-items:center;gap:7px;margin:0 0 5px;color:#a4c5a8}.compat-insight.friction h4{color:#d5a09e}.compat-insight .icon{width:15px;height:15px;flex:none}.compat-insight p{font-size:13px;line-height:1.65;color:#c2c8d2;margin:0}
+.compat-relations{display:grid;grid-template-columns:1fr 1fr;gap:12px;border-block:1px solid #ffffff16;padding:12px 0;margin:4px 0 0}.compat-relations div+div{border-left:1px solid #ffffff16;padding-left:12px}.compat-relations span{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.09em;color:#8e98a8;margin-bottom:5px}.compat-relations b{display:block;font-size:12px;font-weight:500;line-height:1.4;color:#d0d5dd;margin-bottom:4px}.compat-relations p{font-size:11px;line-height:1.45;color:#aeb6c4;margin:0}
+.compat-disclaimer{font-size:10px;line-height:1.45;color:#909bab;margin:10px 0 0;text-align:center}
+/* V30.1: one shared celestial field, behind the pair rather than in the gap. */
+#viewer.paired .card-stage > .single-halo{opacity:0}
+.pair-halo{display:none;position:absolute;pointer-events:none;z-index:-1;left:50%;top:50%;width:min(98%,600px);height:auto;transform:translate(-50%,-50%);opacity:1}
+#viewer.paired .pair-halo{display:block}
+@media(max-width:850px){.pair-halo{width:min(92%,440px);top:48%}}
+@media(max-width:600px){.pair-halo{width:min(91%,360px);top:48%}.compat-overview{font-size:13px}.compat-relations{gap:9px}.compat-relations div+div{padding-left:9px}}
+@media(prefers-reduced-motion:reduce){#viewer.paired .reveal .float{transform:translate3d(var(--float-x),var(--float-rest),0) rotateZ(var(--float-rz))}}
+/* V31.1: input follows the base pose, while the reactive foil tilt stays independent. */
+.float{position:relative}
+.float>.hit{transform:none;z-index:5;border-radius:17px;touch-action:pan-y pinch-zoom}
+@media(max-width:600px){#viewer.paired .float>.hit{border-radius:11px}}
+/* Short landscape view: use horizontal space for the cards and editorial panel. */
+@media(orientation:landscape) and (min-width:600px) and (max-height:500px){
+ #viewer .detail,#viewer.paired .detail{width:min(1080px,100%);grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,calc(3 * var(--design-vw, 1vw)),34px);padding:18px 22px 24px;align-items:start;margin:auto}
+ #viewer .card-stage,#viewer.paired .card-stage{min-height:0;align-self:start;align-content:center;row-gap:8px;padding-block:8px}
+ #viewer .reveal{width:min(100%,calc((calc(100 * var(--design-dvh, 1dvh)) - 78px)/1.4),236px)}
+ #viewer.paired .reveal{width:min(100%,calc((calc(100 * var(--design-dvh, 1dvh)) - 88px)/1.4),230px)}
+ #viewer.paired .card-stage{column-gap:10px}
+ #viewer.paired #reveal{margin-right:-4px}
+ #viewer.paired .partner-reveal{margin-left:-4px}
+ #viewer.paired #reveal .float{--float-x:9px;--float-rz:-5deg;--float-rest:-2px;--float-peak:-9px}
+ #viewer.paired .partner-reveal .float{--float-x:-9px;--float-rz:5deg;--float-rest:3px;--float-peak:-4px}
+ #viewer .info{width:100%;max-width:390px;justify-self:center;align-self:start}
+ #viewer .info-panel{align-self:start}
+ 
+ 
+ 
+ #viewer.paired .pair-halo{width:min(98%,420px)}
+ #viewer.paired .pair-ground{bottom:12px;height:21px}
+}
+
+/* V31.2: degrade secondary materials only in paired mode after measured sustained delays. */
+#viewer.paired[data-pair-render-tier="light"] :is(.glare,.frame-light){opacity:0!important}
+#viewer.paired[data-pair-render-tier="light"] :is(.card-label small,.card-label .sub,.card-heading>span:first-child){--text-light:0!important;--text-x:50%!important;filter:none}
+
+/* V35.7: ambient light follows the approved card choreography, rather than
+   replacing the gradient at the instant the layout or identity changes. */
+@property --ambient-partner{syntax:"<color>";inherits:true;initial-value:#e9b974}
+.ambient-pair{position:absolute;inset:0;pointer-events:none;z-index:-2;opacity:0;--ambient-partner:var(--pair-accent,var(--accent));background:radial-gradient(ellipse at 24% 43%,color-mix(in srgb,var(--accent) 13%,#0d1320) 0%,transparent 54%),radial-gradient(ellipse at 54% 43%,color-mix(in srgb,var(--ambient-partner) 11%,#0d1320) 0%,transparent 51%),#0b0f17;transition:opacity var(--ambient-duration,850ms) cubic-bezier(.42,0,.24,1),--ambient-partner 620ms cubic-bezier(.32,0,.24,1)}
+#viewer.paired:not(.ambient-unpairing) .ambient-pair{opacity:1}
+#viewer:not([open]) .ambient-pair{transition:none;opacity:0}
+.pair-halo{--ambient-partner:var(--pair-accent,var(--accent));transition:--ambient-partner 620ms cubic-bezier(.32,0,.24,1)}
+/* The single halo is explicitly crossfaded at its original geometry during Shared Fan. */
+#viewer .card-stage > .single-halo{transition:none}
+#viewer .card-stage:after{transition:opacity 420ms cubic-bezier(.42,0,.24,1)}
+#viewer.ambient-home .card-stage > .single-halo,#viewer.ambient-home .card-stage:after{opacity:0;transition:none;animation:none!important}
+/* The field and stars reach zero before the dialog closes, never snap away. */
+#viewer.journey .stage:before{animation-duration:calc(var(--journey-open,980ms)*.86)}
+#viewer.journey .stage:after{animation-duration:calc(var(--journey-open,980ms)*.86)}
+#viewer.journey.departing .stage:before,#viewer.journey.departing .stage:after{animation-duration:var(--journey-close,780ms)}
+@media(prefers-reduced-motion:reduce){.ambient-pair,.pair-halo,#viewer .card-stage > .single-halo,#viewer .card-stage:after{transition:none!important}}
+
+/* Information follows the cards; horizontal-only reveal, with no layout interpolation. */
+#viewer.info-held #info{visibility:hidden;opacity:0!important;pointer-events:none}
+#viewer.pair-moving #info{pointer-events:none}
+.info-transition-ghost{user-select:none;contain:layout style;}
+
+/* V36.2: relationship summary first; optional astrological depth. */
+.compat-header.has-result h2{font:500 11px/1.3 system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#a1aab8}
+.compat-header.has-result{margin-bottom:2px}
+.compat-explore{display:flex;justify-content:center;margin:4px 0 8px}.compat-actions{display:flex;align-items:center;justify-content:center;border-top:1px solid #ffffff16;padding-top:4px;margin-top:8px}
+.compat-more-toggle,.compat-actions .compat-change{display:inline-flex;align-items:center;gap:7px;min-height:44px;width:auto;padding:0;border:0;background:none;font-size:12px;line-height:1.3;white-space:nowrap}
+.compat-more-toggle{color:color-mix(in srgb,var(--accent) 70%,#e5d8b7);font-size:13px;text-align:center;transition:color 180ms ease}.compat-actions .compat-change{color:#9ba5b5;transition:color 180ms ease}.compat-actions .compat-change:hover{color:var(--ink)}
+.compat-more-toggle:hover{color:var(--ink)}
+.compat-more-toggle .icon{width:14px;height:14px;transition:transform 280ms cubic-bezier(.2,.75,.3,1)}
+ .compat-actions .compat-change .icon:first-child{width:15px;height:15px}
+.compat-actions .compat-change .icon:last-child{display:none}
+.compat-reading[hidden]{display:none!important}
+.compat-reading h3{scroll-margin-top:54px}
+.compat-reading .compat-relations{border:0;padding:8px 0 10px}
+.compat-relations div+div{border-left:0}.compat-relations span{font-size:11px;text-transform:none;letter-spacing:.01em}.compat-relations p{font-size:12px;line-height:1.55}
+.compat-reading-deep .compat-result-identity{margin-bottom:22px}
+.compat-reading-deep .compat-insight{margin-bottom:16px}
+.compat-reading-deep .compat-explore{margin-bottom:0}
+/* V37.15 — compatibility uses the same side-by-side breakpoints as the profile.
+   Default styling remains centered for every stacked composition. */
+
+#compat-panel .compat-header.has-result{margin-bottom:13px}
+
+.compat-reading-deep .compat-connection{font-size:15px}
+@media(max-width:600px){.compat-result-identity :is(h3,h2){font-size:clamp(26px,calc(7.4 * var(--design-vw, 1vw)),32px)}.compat-overview{margin:16px 0}.compat-connection{font-size:16px}}
+
+
+
+/* V36.3: printed typography follows the actual card, never the viewport or paired state.
+   Use the 292px single-card artwork as the reference. The face's content width
+   is 290px (the two 1px borders excluded). Parent transforms handle flight scaling. */
+@supports (font-size:1cqw){
+ .face{container-type:inline-size}
+ .card-heading{top:8.275862cqw;left:7.931034cqw;right:7.931034cqw;font-size:3.103448cqw}
+ .card-label{bottom:10.689655cqw;left:4.827586cqw;right:4.827586cqw}
+ .card-label small{font-size:3.448276cqw;margin-bottom:2.413793cqw}
+ .card-label strong{font-size:13.448276cqw}
+ .card-label .sub{font-size:3.448276cqw;margin-top:2.758621cqw}
+}
+/* V36.4: compose the printed lettering once on a reference-size plane.
+   Scale the plane as one object; never recompute its font metrics on pairing. */
+@supports (scale:calc(1px / 1px)) and (width:1cqw){
+ .printed-type{position:absolute;left:-1px;top:-1px;width:292px;height:408.8px;border:1px solid transparent;transform-origin:0 0;scale:calc((100cqw + 2px) / 292px);pointer-events:none}
+ .printed-type .card-heading{top:24px;left:23px;right:23px;font-size:9px;line-height:normal}
+ .printed-type .card-label{bottom:31px;left:14px;right:14px}
+ .printed-type .card-label small{font-size:10px;margin-bottom:7px;line-height:normal}
+ .printed-type .card-label strong{font-size:39px;line-height:1.05}
+ .printed-type .card-label .sub{font-size:10px;margin-top:8px;line-height:normal}
+}
+
+
+/* V36.5: keep the paired stage independent of editorial content height. */
+#viewer.paired{overflow-anchor:none}
+#viewer.compat-open .stage{overflow:clip}
+#viewer.paired .detail{min-height:calc(100 * var(--design-dvh, 1dvh));flex:0 0 auto;margin:0 auto;align-items:start;align-content:start}
+#viewer.paired .card-stage{align-self:start;margin-top:max(0px,calc((calc(100 * var(--design-dvh, 1dvh)) - 532px)/2))}
+#viewer.paired .info{align-self:start;margin-top:max(0px,calc((calc(100 * var(--design-dvh, 1dvh)) - 460px)/2))}
+#viewer.paired .info-panel{align-self:start}
+.compat-header{position:sticky;top:0;z-index:7;isolation:isolate}
+.compat-header.is-stuck::before{content:"";position:absolute;inset:0 -8px;z-index:-1;background:#10151eeb;backdrop-filter:blur(12px);border-bottom:1px solid #ffffff15;border-radius:0 0 8px 8px;pointer-events:none}
+@media(max-width:850px){#viewer.paired .card-stage,#viewer.paired .info{margin-top:0}}
+@media(orientation:landscape) and (min-width:600px) and (max-height:500px){#viewer.paired .card-stage,#viewer.paired .info{margin-top:0}}
+@media(prefers-reduced-motion:reduce){#viewer{scroll-behavior:auto}}
+
+
+/* V37: beginner-facing editorial profile and birthday reference. */
+.landing-instruction{text-wrap:balance}
+#profile-panel .profile-headline{font-family:Georgia,serif;font-size:19px;line-height:1.35;color:var(--accent);margin:14px 0 0}
+#profile-panel .desc{margin:10px 0 14px;text-align:left}
+
+
+
+#profile-panel .facts .fact{min-width:0}
+#profile-panel .fact span{letter-spacing:.08em;line-height:1.4}
+.profile-disclaimer{font-size:10px;line-height:1.5;color:#909bab;margin-top:13px}
+.compat-option{min-height:94px;gap:5px;padding:10px 5px;border-color:#ffffff12;background:#ffffff04}.compat-option svg{width:32px;height:32px}.compat-option span{font-size:12px;color:#d4d9e1}.compat-option[aria-pressed="true"] span{color:var(--partner-accent)}
+.compat-option .partner-dates{display:block;max-width:100%;font-size:10px;line-height:1.3;color:#aeb6c4;white-space:normal;text-wrap:balance;font-variant-numeric:tabular-nums}
+
+
+@media(max-width:600px){.top{gap:6px}.landing-instruction{max-width:280px;font-size:11px;line-height:1.35}#profile-panel .profile-headline{margin-top:10px}#profile-panel .desc{margin:10px 0 12px}.compat-grid{gap:10px}.compat-option{min-height:88px;padding:9px 3px}.compat-option .partner-dates{font-size:10px}}
+@media(max-width:360px){.compat-grid{gap:8px}.compat-option{min-height:84px}.compat-option .partner-dates{font-size:9px}.landing-instruction{max-width:240px}}
+
+
+
+
+/* V37.3 — two-stage sign reading, with a stable card composition. */
+.profile-stages{display:grid;min-width:0;align-items:center}
+.profile-reading{grid-area:1/1;min-width:0;text-align:left}
+.profile-reading[inert]{display:none}
+.profile-reading h3{font-family:Georgia,serif;font-size:22px;font-weight:400;color:var(--accent);margin:8px 0 17px}
+
+
+#profile-panel .profile-reading .facts{border:0;margin:0;gap:14px}
+#profile-panel .profile-reading .fact{padding:5px 0 8px;border:0}
+#profile-panel .profile-reading .fact span{text-transform:none;font-size:11px;letter-spacing:0}
+#profile-panel .profile-reading .fact small{line-height:1.55}
+
+
+@media(max-width:600px){#profile-panel .profile-reading h3,#profile-panel .profile-headline{text-align:center}}
+
+
+/* V37.4 — shared editorial hierarchy, persistent profile navigation. */
+#profile-panel{align-self:start;min-width:0}
+.profile-header{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:5px;position:sticky;top:0;z-index:7;isolation:isolate;margin-bottom:8px}
+.profile-header .info-close{margin:0;grid-row:1;grid-column:3;justify-self:end}
+.profile-header .profile-back{grid-column:1;justify-self:start}
+.profile-header .profile-back[hidden]{display:none}
+.profile-header.is-stuck::before{content:"";position:absolute;inset:0 -8px;z-index:-1;background:#10151eeb;backdrop-filter:blur(12px);border-bottom:1px solid #ffffff15;border-radius:0 0 8px 8px;pointer-events:none}
+#viewer:not(.compat-open) .stage{overflow:clip}
+
+
+#profile-panel .subtitle{font-size:12px;margin:0 0 10px;line-height:1.5}
+
+#profile-panel .desc{font-size:13px;line-height:1.7;text-align:left;margin:0 0 18px}
+
+
+#profile-panel .profile-astrology{border-top:1px solid #ffffff16;padding-top:13px;margin-top:19px}
+#profile-panel .profile-astrology>h4{font-size:10px;line-height:1.4;font-weight:500;color:#a1aab8;text-transform:uppercase;letter-spacing:.1em;margin:0 0 8px}
+#profile-panel .profile-reading .facts{gap:18px}
+#profile-panel .profile-reading .fact{padding:0 0 8px}
+#profile-panel .profile-reading .fact small{font-size:12px;line-height:1.55}
+
+
+#profile-panel #compat-entry:hover,#profile-panel #compat-entry:focus-visible{color:var(--ink)}
+#profile-panel #compat-entry .compat-chevron{display:none}
+
+/* A fixed reading origin on roomy layouts; small screens retain native scrolling. */
+@media(min-width:601px) and (min-height:501px){
+ #viewer:not(.paired) .detail{min-height:calc(100 * var(--design-dvh, 1dvh));flex:0 0 auto;margin:0 auto;align-content:start;align-items:start}
+ #viewer:not(.paired) .card-stage{margin-top:max(0px,calc((calc(100 * var(--design-dvh, 1dvh)) - 560px)/2));align-self:start}
+ #viewer:not(.paired) .info{margin-top:max(0px,calc((calc(100 * var(--design-dvh, 1dvh)) - 560px)/2));align-self:start}
+}
+
+
+
+/* V37.7 — Center the partner picker around the single-card stage on roomy screens.
+   Leave short and stacked layouts in normal document flow. */
+@media(min-width:851px) and (min-height:650px){
+ #viewer:not(.paired).compat-open:has(#compat-picker:not([hidden])) .info{
+   height:480px;
+   grid-template-rows:minmax(0,1fr);
+ }
+ #viewer:not(.paired).compat-open:has(#compat-picker:not([hidden])) #compat-panel{align-self:center}
+}
+
+
+/* V37.8 — Keep the three-column picker readable at intermediate widths.
+   Use the same single-card layout for profile and picker to prevent card jumps. */
+@media (min-width:601px) and (max-width:850px) and (min-height:501px),
+       (min-width:601px) and (max-width:759px) and (max-height:500px){
+ #viewer:not(.paired) .detail{width:min(620px,100%);grid-template-columns:minmax(0,1fr);gap:24px;padding:24px 24px 32px;min-height:calc(100 * var(--design-dvh, 1dvh));flex:0 0 auto;margin:0 auto;align-items:start;align-content:start}
+ #viewer:not(.paired) .card-stage{min-height:0;margin-top:0;align-self:start;padding-block:8px;align-content:center}
+ #viewer:not(.paired) .reveal{width:min(100%,263px)}
+ #viewer:not(.paired) .info{width:100%;max-width:390px;margin-top:0;justify-self:center;align-self:start}
+}
+@media (min-width:601px) and (max-width:759px) and (max-height:500px){
+ #viewer:not(.paired) .reveal{width:min(100%,236px)}
+}
+/* On genuinely wide short screens, give the picker a little more room than the card. */
+@media (orientation:landscape) and (min-width:760px) and (max-width:850px) and (max-height:500px){
+ #viewer:not(.paired) .detail{grid-template-columns:minmax(0,1fr) minmax(320px,1fr)}
+}
+
+
+/* V37.9 — shared responsive composition. The single halo is sized to the
+   physical card, not the potentially much wider stage. Keep the reading origin
+   stable between subviews; use spare viewport height only when it is available. */
+#viewer .card-stage{--single-card-width:292px;--ring-width:calc(var(--single-card-width) * 1.25);--ring-band:calc(var(--single-card-width) * .085)}
+#viewer:not(.paired) .card-stage > .single-halo{width:min(var(--ring-width),100%);box-shadow:0 0 0 var(--ring-band) #ffffff02,0 0 0 calc(var(--ring-band) + 1px) #ffffff08}
+@media(max-width:850px){#viewer .card-stage{--single-card-width:263px}}
+@media(max-width:600px){#viewer .card-stage{--single-card-width:min(calc(65 * var(--design-vw, 1vw)),236px)}}
+@media(orientation:landscape) and (min-width:600px) and (max-height:500px){#viewer .card-stage{--single-card-width:min(calc((calc(100 * var(--design-dvh, 1dvh)) - 78px)/1.4),236px)}}
+@media(min-width:601px) and (max-width:759px) and (max-height:500px){#viewer .card-stage{--single-card-width:236px}}
+
+/* Stacked layouts use a shared, content-independent reading anchor. A change
+   of text can grow downwards, but never pulls the cards up or down. The budget
+   approximates the picker/deep-reading height, not just the short overview. */
+@media (max-width:600px), (min-width:601px) and (max-width:850px) and (min-height:501px), (min-width:601px) and (max-width:759px) and (max-height:500px){
+ #viewer:not(.paired) .detail{
+   --stack-card-width:263px;--stack-gap:24px;--reading-budget:520px;
+   --stage-height:calc(var(--stack-card-width) * 1.4 + 16px);
+   min-height:calc(100 * var(--design-dvh, 1dvh));flex:0 0 auto;margin:0 auto;align-content:start;align-items:start;
+   padding-top:max(24px,calc((calc(100 * var(--design-dvh, 1dvh)) - var(--stage-height) - var(--stack-gap) - var(--reading-budget))/2));
+   padding-bottom:32px;gap:var(--stack-gap);
+ }
+ #viewer:not(.paired) .card-stage{min-height:var(--stage-height);margin-top:0;padding-block:8px;grid-template-rows:auto;row-gap:0;align-content:center;align-self:start}
+ #viewer:not(.paired) .info{margin-top:0;align-self:start;justify-self:center;width:100%;max-width:390px}
+}
+@media(max-width:600px){#viewer:not(.paired) .detail{--stack-card-width:min(calc(65 * var(--design-vw, 1vw)),236px)}}
+@media(min-width:601px) and (max-width:759px) and (max-height:500px){#viewer:not(.paired) .detail{--stack-card-width:236px}}
+
+/* The paired ring retains its approved diameter, but its layout reserves the
+   circle's vertical footprint on stacked screens rather than clipping it. */
+@media (max-width:599px), (min-width:600px) and (max-width:850px) and (min-height:501px), (min-width:600px) and (max-width:759px) and (max-height:500px){
+ #viewer.paired .detail{
+   --pair-stage-height:440px;--pair-gap:24px;--reading-budget:550px;
+   min-height:calc(100 * var(--design-dvh, 1dvh));flex:0 0 auto;margin:0 auto;align-items:start;align-content:start;
+   grid-template-columns:minmax(0,1fr);gap:var(--pair-gap);
+   padding-top:max(24px,calc((calc(100 * var(--design-dvh, 1dvh)) - var(--pair-stage-height) - var(--pair-gap) - var(--reading-budget))/2));
+   padding-bottom:32px;
+ }
+ #viewer.paired .card-stage{min-height:var(--pair-stage-height);margin-top:0;grid-template-rows:auto;row-gap:0;align-content:center;align-self:start;padding-block:0}
+ #viewer.paired .pair-halo{top:50%}
+ #viewer.paired .info{margin-top:0;align-self:start;justify-self:center;width:100%;max-width:390px}
+ #viewer.paired .pair-ground{bottom:max(5%,calc((var(--pair-stage-height) - 372px)/2 - 10px))}
+}
+@media(max-width:600px){
+ #viewer.paired .detail{--pair-stage-height:min(360px,calc((calc(100 * var(--design-vw, 1vw)) - 48px) * .91))}
+ #viewer.paired .pair-ground{bottom:10%}
+}
+
+/* Keep the shared halo inside the visible landscape stage, too. */
+@media (orientation:landscape) and (min-width:760px) and (max-height:500px){
+ #viewer.paired .card-stage{min-height:min(420px,calc(calc(100 * var(--design-dvh, 1dvh)) - 42px));align-content:center;grid-template-rows:auto;row-gap:0}
+ #viewer.paired .pair-halo{width:min(98%,420px,calc(calc(100 * var(--design-dvh, 1dvh)) - 42px));top:50%}
+}
+/* V37.12 — profile and compatibility share the same editorial rhythm. */
+.profile-header{margin-bottom:2px}
+.profile-date{grid-column:2;grid-row:1;text-align:center;font:500 11px/1.3 system-ui,sans-serif;letter-spacing:.035em;color:#a1aab8;margin:0}
+#profile-panel .profile-reading{text-align:left}
+#profile-panel .profile-reading-deep .profile-identity{margin-bottom:22px}
+#profile-panel .profile-reading-deep .profile-sign-reference{font-size:15px}
+#profile-panel #compat-entry .compat-chevron{display:none}
+#profile-panel .profile-qualities h4{color:#a4c5a8;font-size:13px;font-weight:500}
+#profile-panel .profile-qualities p{color:#c2c8d2;text-shadow:none}
+#viewer .card-stage{--ring-width:calc(var(--single-card-width) * 1.42)}
+#viewer .card-stage > .single-halo,#viewer:not(.paired) .card-stage > .single-halo{border:0;box-shadow:none}
+.single-halo svg{display:block;width:100%;height:100%;overflow:visible}
+#profile-panel .profile-identity{text-align:center;margin:0;padding:4px 0 0;border:0}
+#profile-panel .profile-identity h2{font:400 clamp(26px,calc(3 * var(--design-vw, 1vw)),38px)/1.12 Georgia,serif;color:var(--ink);margin:0 0 8px;letter-spacing:-.035em;scroll-margin-top:54px}
+#profile-panel .profile-headline,#profile-panel .profile-sign-reference{font:400 17px/1.3 Georgia,serif;color:var(--accent);margin:0;text-align:center}
+#profile-panel .profile-qualities{margin:0 0 16px;text-align:left}
+#profile-panel .profile-reading .compat-explore{display:flex;justify-content:center;margin:4px 0 8px}
+#profile-panel .profile-actions{border-top:1px solid #ffffff16;margin-top:8px;padding-top:4px;display:flex;align-items:center;justify-content:center}
+#profile-panel #compat-entry{display:inline-flex;align-items:center;justify-content:center;width:auto;min-height:44px;padding:0;border:0;background:none;color:#9ba5b5;font-size:12px;line-height:1.3;gap:7px;white-space:nowrap}
+#profile-panel .profile-disclaimer{text-align:center;font-size:10px;line-height:1.45;color:#909bab;margin:10px 0 0}
+@media(max-width:600px){#profile-panel .profile-identity h2{font-size:clamp(26px,calc(7.4 * var(--design-vw, 1vw)),32px)}#profile-panel .profile-headline{font-size:16px}}
+
+
+/* V37.13 — align the single-sign reading with its text column only when
+   the card and reading are side by side. Match the existing layout breakpoints. */
+@media (min-width:851px), (orientation:landscape) and (min-width:760px) and (max-width:850px) and (max-height:500px){
+ #profile-panel .profile-identity,
+ #profile-panel .profile-headline,
+ #profile-panel .profile-sign-reference,
+ #profile-panel .profile-date,
+ #profile-panel .profile-disclaimer{text-align:left}
+ #profile-panel .profile-header:has(.profile-back[hidden]) .profile-date{grid-column:1/3}
+ #profile-panel .profile-reading .compat-explore,
+ #profile-panel .profile-actions{justify-content:flex-start}
+ #profile-panel .compat-more-toggle{text-align:left}
+
+ #compat-panel .compat-header h2{text-align:left;justify-self:start}
+ #compat-panel .compat-prompt{text-align:left}
+ #compat-panel .compat-result-identity{text-align:left}
+ #compat-panel .compat-explore,#compat-panel .compat-actions{justify-content:flex-start}
+ #compat-panel .compat-more-toggle,#compat-panel .compat-actions .compat-change{text-align:left}
+ #compat-panel .compat-disclaimer{text-align:left}
+}
+
+/* Profile values insight shared by all signs. */
+#profile-panel .profile-values h4{color:var(--accent)}
+
+/* Shared secondary actions and copy feedback. */
+#profile-panel .profile-actions,#compat-panel .compat-actions{gap:4px 20px;flex-wrap:wrap}
+.share-action{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:0;border:0;background:none;color:#aeb6c4;font-size:12px;line-height:1.3;white-space:nowrap;transition:color .18s ease}
+.share-action .icon{width:15px;height:15px;flex:none}
+.share-action:hover,.share-action:focus-visible,.share-action[data-copied]{color:var(--accent)}
+
+/* Minimum design canvas: all dimensions and transforms remain in 320px design space. */
+html[data-narrow-canvas]{zoom:var(--narrow-scale);--design-vw:calc(1vw / var(--narrow-scale));--design-dvh:calc(1dvh / var(--narrow-scale));--design-svh:calc(1svh / var(--narrow-scale))}
+/* Below the minimum design width, keep the scaled composition compact and
+   top-aligned. Spare viewport height belongs below the content, not between it. */
+html[data-narrow-canvas] .shell{min-height:0;margin-block:0}
+html[data-narrow-canvas] main{flex:0 0 auto;justify-content:flex-start}
+html[data-narrow-canvas] #viewer:not(.paired) .detail,
+html[data-narrow-canvas] #viewer.paired .detail{min-height:0;margin:0 auto;padding-top:24px;align-content:start;align-items:start;flex:0 0 auto}
+
+
+/* Local copies of the original static interface geometry. */
+.icon{display:inline-block;flex:none;background-color:currentColor;-webkit-mask:var(--icon) center / contain no-repeat;mask:var(--icon) center / contain no-repeat;forced-color-adjust:none}
+.icon-wordmark{--icon:url("../assets/icons/wordmark.svg?v=20261126-2")}
+.icon-arrow-left{--icon:url("../assets/icons/arrow-left.svg?v=20261126-2")}
+.icon-close{--icon:url("../assets/icons/close.svg?v=20261126-2")}
+.icon-sparkle{--icon:url("../assets/icons/sparkle.svg?v=20261126-2")}
+.icon-compass{--icon:url("../assets/icons/compass.svg?v=20261126-2")}
+.icon-chevron-right{--icon:url("../assets/icons/chevron-right.svg?v=20261126-2")}
+.icon-flame{--icon:url("../assets/icons/flame.svg?v=20261126-2")}
+.icon-heart{--icon:url("../assets/icons/heart.svg?v=20261126-2")}
+.icon-link{--icon:url("../assets/icons/link.svg?v=20261126-2")}
+.icon-chevron-left{--icon:url("../assets/icons/chevron-left.svg?v=20261126-2")}
+.icon-swap{--icon:url("../assets/icons/swap.svg?v=20261126-2")}
+.icon-chevron-right-round-cap{--icon:url("../assets/icons/chevron-right-round-cap.svg?v=20261126-2")}
+
+/* Copy confirmation floats above the action without affecting its layout. */
+.icon-check{--icon:url("../assets/icons/check.svg?v=20261126-6")}
+.share-confirmation{position:fixed;z-index:50;display:flex;align-items:center;gap:7px;width:max-content;box-sizing:border-box;padding:8px 11px;border:1px solid #ffffff24;border-radius:8px;background:#202936;color:#eae8e2;box-shadow:0 6px 20px #0006;font:500 12px/1.3 system-ui,sans-serif;text-align:left;pointer-events:none;opacity:0;visibility:hidden;transition:opacity 180ms ease,visibility 0s linear 180ms}
+.share-confirmation .icon{width:15px;height:15px;color:#a4c5a8}
+.share-confirmation.is-visible{opacity:1;visibility:visible;transition:opacity 180ms ease,visibility 0s}
+@media(prefers-reduced-motion:reduce){.share-confirmation,.share-confirmation.is-visible{transition:none}}
+@media(forced-colors:active){.share-confirmation .icon{color:CanvasText}}
