@@ -75,11 +75,26 @@ async function restoreSharedReading(){
  // Existing query links remain valid. Path destinations preserve their explicit order.
  const sign=indexOf(single?single[1]:pair?pair[1]:params.get('sign'));
  const partner=indexOf(pair?pair[2]:single?null:params.get('partner'));
- if(sign<0){if(params.has('sign')||params.has('partner'))syncShareAddress();playDeckIntro();return;}
+ if(sign<0){if(params.has('sign')||params.has('partner'))syncShareAddress();return {home:true};}
  // A direct link starts at the requested reading, without playing the homepage deal.
  await openSign(sign,grid.children[sign].firstElementChild,{immediate:true});
  if(partner>=0){setCompatibility(true,{focus:false,animate:false});renderPartner(partner);renderInterpretation(partner);showCompatibilityContent(true,{animate:false});await showPair(partner,{immediate:true});$('result-title').focus({preventScroll:true});}
  syncShareAddress();
+ return {home:false,focus:partner>=0?$('result-title'):tilt};
 }
-restoreSharedReading();
+async function initializeFirstView(){
+ let initial;
+ try{
+  initial=await restoreSharedReading();
+  if(document.fonts?.ready)await document.fonts.ready;
+  // Prepare the initial animation in the frame that will reveal the finished DOM.
+  await new Promise(resolve=>requestAnimationFrame(resolve));
+  if(initial.home)playDeckIntro();
+ }catch(error){console.error('Unable to initialize the first view:',error)}
+ finally{
+  window.__zodiacInitialReveal?.();
+  if(initial?.focus&&viewer.open)initial.focus.focus({preventScroll:true});
+ }
+}
+initializeFirstView();
 
