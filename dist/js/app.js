@@ -1,9 +1,11 @@
 // Shareable reading URLs. A shared reading always opens at its overview.
 const signSlug=index=>signs[index].name.toLowerCase();
+// Capture the base before replaceState can change how a relative <base> resolves.
+const appBaseURL=new URL(document.baseURI);
 function readingURL(sign=null,partner=null){
  const url=new URL(location.href);url.searchParams.delete('sign');url.searchParams.delete('partner');url.hash='';
- if(sign!==null)url.searchParams.set('sign',signSlug(sign));
- if(partner!==null&&sign!==null)url.searchParams.set('partner',signSlug(partner));
+ const root=appBaseURL.pathname.endsWith('/')?appBaseURL.pathname:appBaseURL.pathname.replace(/[^/]*$/,'');
+ url.pathname=root+(sign===null?'':partner===null?'sign/'+signSlug(sign)+'/':'compatibility/'+signSlug(sign)+'-'+signSlug(partner)+'/');
  return url;
 }
 function syncShareAddress(){
@@ -67,7 +69,12 @@ viewer.addEventListener('close',()=>{shareCopyEpoch++;resetShareFeedback();syncS
 async function restoreSharedReading(){
  const params=new URL(location.href).searchParams;
  const indexOf=value=>value===null?-1:signs.findIndex(sign=>sign.name.toLowerCase()===value.toLowerCase());
- const sign=indexOf(params.get('sign')),partner=indexOf(params.get('partner'));
+ const root=appBaseURL.pathname.endsWith('/')?appBaseURL.pathname:appBaseURL.pathname.replace(/[^/]*$/,'');
+ const path=location.pathname.startsWith(root)?location.pathname.slice(root.length):'';
+ const single=path.match(/^sign\/([a-z]+)\/$/i),pair=path.match(/^compatibility\/([a-z]+)-([a-z]+)\/$/i);
+ // Existing query links remain valid. Path destinations preserve their explicit order.
+ const sign=indexOf(single?single[1]:pair?pair[1]:params.get('sign'));
+ const partner=indexOf(pair?pair[2]:single?null:params.get('partner'));
  if(sign<0){if(params.has('sign')||params.has('partner'))syncShareAddress();playDeckIntro();return;}
  // A direct link starts at the requested reading, without playing the homepage deal.
  await openSign(sign,grid.children[sign].firstElementChild,{immediate:true});
