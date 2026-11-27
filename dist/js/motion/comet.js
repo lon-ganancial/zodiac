@@ -17,12 +17,19 @@ async function openSign(i,b,{immediate=false}={}){
  if(journeyBusy||viewer.open)return;returnFocus=b;showSign(i);resetTilt(true);
  if(immediate||!canAnimate()){for(const slot of grid.children)resetGridPose(slot.firstElementChild);viewer.showModal();document.body.style.overflow='hidden';viewer.scrollTop=0;syncShareAddress();tilt.focus({preventScroll:true});return}
  const motionProfile=COMET_SWEEP,source=designRect(b.parentElement),pickup={...gridPoses.get(b).pose};begin('journey');viewer.showModal();document.body.style.overflow='hidden';viewer.scrollTop=0;syncShareAddress();
- const target=designRect(reveal),tile=flightTile(b,source),animations=[];b.style.visibility='hidden';b.parentElement.classList.add('in-flight');for(const slot of grid.children)resetGridPose(slot.firstElementChild);
+ const target=designRect(reveal),tile=flightTile(b,source),animations=[];let handoffStyles=null;b.style.visibility='hidden';b.parentElement.classList.add('in-flight');for(const slot of grid.children)resetGridPose(slot.firstElementChild);
  try{animate(home,[{opacity:1},{opacity:.07}],{duration:650,easing:motionProfile.ease},animations);
- animate(tile,flipFrames(source,target,false,false,pickup),{duration:motionProfile.open},animations);const rim=tile.querySelector('.back-rim');if(rim)animate(rim,[{opacity:.83*pickup.a},{opacity:0,offset:faceEdge()},{opacity:0}],{duration:motionProfile.open},animations);animate(reveal,flipFrames(source,target,true,false,pickup),{duration:motionProfile.open},animations);
+ animate(tile,flipFrames(source,target,false,false,pickup),{duration:motionProfile.open},animations);const rim=tile.querySelector('.back-rim');if(rim)animate(rim,[{opacity:.83*pickup.a},{opacity:0,offset:faceEdge()},{opacity:0}],{duration:motionProfile.open},animations);const arrival=animate(reveal,flipFrames(source,target,true,false,pickup),{duration:motionProfile.open},animations);
+ // On touch layouts, settle the journey styles when the card arrives, before the
+ // information trail finishes. Keep idle motion and interaction held until cleanup.
+ if(matchMedia('(max-width:850px) and (pointer:coarse)').matches)arrival.finished.then(()=>{
+  if(!viewer.open||!journeyBusy||!viewer.classList.contains('journey')||viewer.classList.contains('departing'))return;
+  handoffStyles={floating:floating.style.animationPlayState,overflow:viewer.style.overflow,pointer:viewer.style.pointerEvents};
+  floating.style.animationPlayState='paused';viewer.style.overflow='hidden';viewer.style.pointerEvents='none';viewer.classList.remove('journey');
+ }).catch(()=>{});
  animate(tile,faceVisibility(false),{duration:motionProfile.open},animations);animate(reveal,faceVisibility(true),{duration:motionProfile.open},animations);
  animate($('info'),infoFrames(1),{duration:INFO_TRAIL,delay:motionProfile.open,easing:INFO_EASE},animations);
- await settle(animations)}finally{cleanup(animations,tile,b);tilt.focus({preventScroll:true})}
+ await settle(animations)}finally{try{cleanup(animations,tile,b)}finally{if(handoffStyles){floating.style.animationPlayState=handoffStyles.floating;viewer.style.overflow=handoffStyles.overflow;viewer.style.pointerEvents=handoffStyles.pointer}}tilt.focus({preventScroll:true})}
 }
 async function closeSign(){
  if(journeyBusy||!viewer.open||pairClosing||viewer.classList.contains('pair-moving'))return;
